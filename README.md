@@ -5,7 +5,7 @@ Anddea Builds
 
 Anddea is a variant of the Revanced Extended.
 
-Get the [latest Anddea release](https://github.com/mandyoquinha-hash/Anddea_Builds-Recommended-MicroG/releases/20260899)
+Get the [latest Anddea release](https://github.com/mandyoquinha-hash/Anddea_Builds-Recommended-MicroG/releases/20260901)
 
 ## If you are having trouble with the classic mount method of the modules
 such as,
